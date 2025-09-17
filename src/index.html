@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./output.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <title>Last-vpn</title>
+</head>
+
+<body>
+  <header>
+    <nav class="max-w-[1200px] container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="/">
+        <div class="text-2xl font-bold flex items-center gap-2">
+          <img src="./images/logo.png" alt="logo" class="h-8">
+          <span class="text-primary">LaslesVPN</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <ul class="hidden md:flex space-x-8">
+        <li><a href="#home" class="text-gray-600 hover:text-primary">About</a></li>
+        <li><a href="#features" class="text-gray-600 hover:text-primary">Features</a></li>
+        <li><a href="#pricing" class="text-gray-600 hover:text-primary">Pricing</a></li>
+        <li><a href="#testimonials" class="text-gray-600 hover:text-primary">Testimonials</a></li>
+        <li><a href="#services" class="text-gray-600 hover:text-primary">Services</a></li>
+        <li><a href="#subscribe" class="text-gray-600 hover:text-primary">Help</a></li>
+      </ul>
+
+      <!-- Desktop Buttons -->
+      <div class="space-x-4 hidden md:flex">
+        <button class="text-gray-600 hover:text-primary">Sign In</button>
+        <button class="bg-primary text-white hover:bg-red-600 px-4 py-2 rounded-full cursor-pointer">Sign Up</button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+      class="md:hidden fixed inset-0 z-50 bg-white transform -translate-x-full transition-transform duration-300 ease-in-out">
+      <div class="flex flex-col h-full">
+        <!-- Mobile Menu Header -->
+        <div class="flex justify-between items-center p-4 border-b border-gray-200">
+          <div class="text-2xl font-bold flex items-center gap-2">
+            <img src="./images/logo.png" alt="logo" class="h-8">
+            <span class="text-primary">LaslesVPN</span>
+          </div>
+          <button id="mobile-menu-close" class="p-2 rounded-lg hover:bg-gray-100 transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation Links -->
+        <nav class="flex-1 px-4 py-6">
+          <ul class="space-y-4">
+            <li><a href="#home"
+                class="block text-lg text-gray-600 hover:text-primary py-2 border-b border-gray-100">About</a></li>
+            <li><a href="#features"
+                class="block text-lg text-gray-600 hover:text-primary py-2 border-b border-gray-100">Features</a></li>
+            <li><a href="#pricing"
+                class="block text-lg text-gray-600 hover:text-primary py-2 border-b border-gray-100">Pricing</a></li>
+            <li><a href="#testimonials"
+                class="block text-lg text-gray-600 hover:text-primary py-2 border-b border-gray-100">Testimonials</a>
+            </li>
+            <li><a href="#services"
+                class="block text-lg text-gray-600 hover:text-primary py-2 border-b border-gray-100">Services</a></li>
+            <li><a href="#subscribe"
+                class="block text-lg text-gray-600 hover:text-primary py-2 border-b border-gray-100">Help</a></li>
+          </ul>
+        </nav>
+
+        <!-- Mobile Menu Buttons -->
+        <div class="p-4 border-t border-gray-200 space-y-3">
+          <button class="w-full text-gray-600 hover:text-primary py-3 text-lg font-medium">Sign In</button>
+          <button
+            class="w-full bg-primary text-white hover:bg-red-600 py-3 rounded-lg font-medium transition-colors">Sign
+            Up</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="max-w-[1200px] container mx-auto px-4 py-28 flex flex-col md:flex-row items-center gap-12">
+    <div class="md:w-1/2 mb-8 space-y-8">
+      <h1 class="lg:text-6xl md:text-5xl text-4xl font-bold text-gray-900 leading-tight">Want anything to be<br
+          class="lg:block hidden"> easy with lasleVPN.</h1>
+      <p class="text-gray-600 text-lg leading-relaxed max-w-xl"> Provide a network for all your needs with ease and fun
+        using LaslesVPN discover interesting features from us.</p>
+      <div class="pt-4">
+        <button
+          class="bg-red-500 text-white px-12 py-4 rounded-lg hover:bg-red-600 shadow-lg hover:shadow-xl transition-all duration-300 ease-in-out font-medium hover:translate-y-1 cursor-pointer">Get
+          Started</button>
+      </div>
+    </div>
+    <div class="md:w-1/2">
+      <img src="./images/banner.png" alt="VPN-ilustration" class="w-full">
+    </div>
+  </section>
+  <section class="max-w-[1200px] container mx-auto px-4 py-16" id="features">
+    <div class="bg-white rounded-xl shadow-lg p-8" data-aos="fade-up">
+      <div
+        class="flex flex-col md:flex-row justify-around items-center divide-y md:divide-y-0 md:divide-x divide-gray-200">
+        <!-- Users Stats -->
+        <div class="flex items-center gap-6 px-12 py-6 md:py-0">
+          <div class="p-5 bg-red-100 rounded-full">
+            <img src="./images/user.png" alt="user" class="size-8">
+          </div>
+          <div>
+            <h3 class="text-3xl font-bold text-gray-900">90+</h3>
+            <p class="text-gray-600">Users</p>
+          </div>
+        </div>
+
+        <!-- Locations Stats -->
+        <div class="flex items-center gap-6 px-12 py-6 md:py-0">
+          <div class="p-5 bg-red-100 rounded-full">
+            <img src="./images/location.png" alt="location" class="size-8">
+          </div>
+          <div>
+            <h3 class="text-3xl font-bold text-gray-900">30+</h3>
+            <p class="text-gray-600">Locations</p>
+          </div>
+        </div>
+
+        <!-- Servers Stats -->
+        <div class="flex items-center gap-6 px-12 py-6 md:py-0">
+          <div class="p-5 bg-red-100 rounded-full">
+            <img src="./images/storage.png" alt="location" class="size-8">
+          </div>
+          <div>
+            <h3 class="text-3xl font-bold text-gray-900">50+</h3>
+            <p class="text-gray-600">Servers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-[1200px] container mx-auto px-4 py-24" id="features">
+    <div class="flex flex-col md:flex-row items-center gap-12">
+      <div class="md:w-1/2" data-aos="fade-right">
+        <img src="./images/features.png" alt="features" class="w-full">
+      </div>
+      <div class="md:w-1/2 space-y-8" data-aos="fade-left">
+        <h2 class="text-4xl font-bold text-gray-900 leading-tight">We Provide Many<br>
+          Features You Can Use</h2>
+        <p> You can explore the features that we provide with fun and <br class="hidden sm:block"> have their own
+          functions each feature.</p>
+        <ul class="space-y-4">
+          <li class="flex items-center gap-3">
+            <div class="p-1 rounded-full bg-green-100">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-gray-600">Powerful online protection</span>
+            </div>
+          </li>
+          <li class="flex items-center gap-3">
+            <div class="p-1 rounded-full bg-green-100">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-gray-600">Internet without borders</span>
+            </div>
+          </li>
+          <li class="flex items-center gap-3">
+            <div class="p-1 rounded-full bg-green-100">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-gray-600">Supercharged VPN</span>
+            </div>
+          </li>
+          <li class="flex items-center gap-3">
+            <div class="p-1 rounded-full bg-green-100">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+              <span class="text-gray-600">No specific time limits</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-[1200px] container mx-auto px-4 py-24 bg-gray-50" id="pricing">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <h2 class="text-4xl font-bold text-gray-900 mb-4">Choose Your Plan</h2>
+      <p class="text-gray-600">Let's choose the package that is best for you and explore it happily and cheerfully.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+      <div
+        class="bg-white p-8 rounded-2xl border-2 border-gray-200 flex flex-col items-center hover:border-red-500 transition duration-300 hover:-translate-y-2"
+        data-aos="fade-up" data-aos-delay="100">
+        <img src="./images/box.png" alt="free plan" class="w-32 mb-8">
+        <h3 class="text-2xl font-bold mb-8">Free Plan</h3>
+        <ul>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Unlimited Bandwidth
+          </li>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Encrypted Connection
+          </li>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            No Traffic Logs
+          </li>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Works on All Devices
+          </li>
+        </ul>
+        <div class="text-2xl font-bold mb-8">Free</div>
+        <button
+          class="border-2 border-red-500 text-red-500 px-16 py-2 rounded-full hover:bg-red-500 hover:text-white transition duration-300">Select</button>
+      </div>
+      <div
+        class="bg-white p-8 rounded-2xl border-2 border-gray-200 flex flex-col items-center hover:border-red-500 transition duration-300 hover:-translate-y-2"
+        data-aos="fade-up" data-aos-delay="100">
+        <img src="./images/box.png" alt="standart plan" class="w-32 mb-8">
+        <h3 class="text-2xl font-bold mb-8">Standard Plan</h3>
+        <ul>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Unlimited Bandwidth
+          </li>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Encrypted Connection
+          </li>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            No Traffic Logs
+          </li>
+          <li>
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Works on All Devices
+          </li>
+        </ul>
+        <div class="text-2xl font-bold mb-8">$9</div>
+        <button
+          class="border-2 border-red-500 text-red-500 px-16 py-2 rounded-full hover:bg-red-500 hover:text-white transition duration-300">Select</button>
+      </div>
+      <div
+        class="bg-white p-8 rounded-2xl border-2 border-gray-200 flex flex-col items-center hover:border-red-500 transition duration-300 hover:-translate-y-2"
+        data-aos="fade-up" data-aos-delay="100">
+        <img src="./images/box.png" alt="premium plan" class="w-32 mb-8">
+        <h3 class="text-2xl font-bold mb-8">Premium Plan</h3>
+        <ul class="space-y-4 mb-8 flex-grow">
+          <li class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Unlimited Bandwidth
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Encrypted Connection
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            No Traffic Logs
+          </li>
+          <li class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+            Works on All Devices
+          </li>
+        </ul>
+        <div class="text-2xl font-bold mb-8">$12</div>
+        <button
+          class="border-2 border-red-500 text-red-500 px-16 py-2 rounded-full hover:bg-red-500 hover:text-white transition duration-300">Select</button>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-[1200px] container mx-auto px-4 py-24" id="network">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <h2 class="text-4xl font-bold text-gray-900 mb-4"> Huge Global Network<br>
+        of Fast VPN</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">See <span class="font-medium">LaslesVPN</span> everywhere to make it
+        easier for you when you move locations.</p>
+    </div>
+    <div class="mb-16" data-aos="zoom-in">
+      <img src="./images/map.png" class="w-full" alt="Global Network Map">
+    </div>
+    <div class="flex flex-wrap justify-center items-center gap-12 opacity-75" data-aos="fade-up">
+      <img src="./images/netflix.png" alt="netflix" class="h-12 grayscale hover:grayscale-0 transition duration-300">
+      <img src="./images/reddit.png" alt="reddit" class="h-12 grayscale hover:grayscale-0 transition duration-300">
+      <img src="./images/spotify.png" alt="spotify" class="h-12 grayscale hover:grayscale-0 transition duration-300">
+      <img src="./images/amazon.png" alt="amazon" class="h-12 grayscale hover:grayscale-0 transition duration-300">
+      <img src="./images/discord.png" alt="discord" class="h-12 grayscale hover:grayscale-0 transition duration-300">
+    </div>
+  </section>
+  <section class="max-w-[1200px] container mx-auto px-4 py-24" id="testimonials">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold text-[#0B132A] mb-5">
+        Trusted by Thousands of<br>
+        Happy Customer
+      </h2>
+      <p class="text-[#4F5665] max-w-2xl mx-auto">
+        These are the stories of our customers who have joined us with great pleasure when using this crazy feature.
+      </p>
+    </div>
+
+    <!-- Testimonials Slider -->
+    <div class="swiper testimonialSwiper">
+      <div class="swiper-wrapper">
+        <!-- Testimonials will be inserted here by JavaScript -->
+      </div>
+
+      <!-- Navigation Controls -->
+      <div class="flex justify-between items-center mt-12">
+        <!-- Pagination Dots -->
+        <div class="swiper-pagination !relative !bottom-0 !w-auto">
+
+        </div>
+
+        <!-- Navigation Arrows -->
+        <div class="flex sm:!flex lg:!flex xl:!flex gap-4">
+          <div
+            class="swiper-button-prev !static !w-[60px] !h-[60px] flex items-center justify-center rounded-full border-2 border-[#F53855] text-[#F53855] hover:bg-red-200 hover:text-white transition-all after:!content-['']">
+            <img src="./images/arrow-left.png" alt="arrow-left" class="w-6 h-6">
+          </div>
+          <div
+            class="swiper-button-next !static !w-[60px] !h-[60px] flex items-center justify-center rounded-full bg-[#F53855] text-white hover:opacity-90 transition-all after:!content-['']">
+            <img src="./images/arrow-right.png" alt="arrow-right" class="w-6 h-6">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="max-w-[1200px] container mx-auto px-4 py-16" id="subscribe">
+    <div class="bg-white rounded-xl shadow-lg lg:p-16 md:p-12 p-8 hover:shadow-2xl transition-all duration-500"
+      data-aos="fade-up">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+        <!-- Left Content -->
+        <div>
+          <h2 class="lg:text-4xl md:text-3xl text-2xl font-bold text-[#0B132A] mb-5">
+            Subscribe Now for<br>
+            Get Special Features!
+          </h2>
+          <p class="text-[#4F5665]">
+            Let's subscribe with us and find the fun.
+          </p>
+        </div>
+
+        <!-- Right Content -->
+        <div>
+          <button
+            class="bg-[#F53855] text-white lg:px-16 lg:py-4 md:px-12 md:py-3 px-8 py-2 rounded-xl hover:opacity-90 transition-all duration-300 shadow-xl hover:shadow-2xl">
+            Subscribe Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-[#F8F8F8]">
+    <div class="max-w-[1200px] container mx-auto px-4 py-24">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <!-- Brand Column -->
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-2 mb-5">
+            <img src="./images/logo.png" alt="LaslesVPN" class="h-8">
+            <span class="text-xl font-bold">LaslesVPN</span>
+          </div>
+          <p class="text-[#4F5665] mb-8">
+            LaslesVPN is a private virtual network that has unique features and has high security.
+          </p>
+          <div class="flex gap-4">
+            <a href="#"
+              class="p-2 rounded-full bg-red-500 shadow-md hover:shadow-lg transition-all hover:-translate-y-1 duration-300">
+              <img src="./images/facebook.png" alt="Facebook" class="w-4 h-4">
+            </a>
+            <a href="#"
+              class="p-2 rounded-full bg-red-500 shadow-md hover:shadow-lg transition-all hover:-translate-y-1 duration-300">
+              <img src="./images/twitter.png" alt="Twitter" class="w-4 h-4">
+            </a>
+            <a href="#"
+              class="p-2 rounded-full bg-red-500 shadow-md hover:shadow-lg transition-all hover:-translate-y-1 duration-300">
+              <img src="./images/instagram.png" alt="Instagram" class="w-4 h-4">
+            </a>
+          </div>
+          <p class="text-[#AFB5C0] mt-8">©2020LaslesVPN</p>
+        </div>
+
+        <!-- Product Column -->
+        <div>
+          <h3 class="font-medium text-lg mb-6">Product</h3>
+          <ul class="space-y-4 text-[#4F5665]">
+            <li><a href="#" class="hover:text-[#F53855]">Download</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Pricing</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Locations</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Server</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Countries</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Blog</a></li>
+          </ul>
+        </div>
+
+        <!-- Engage Column -->
+        <div>
+          <h3 class="font-medium text-lg mb-6">Engage</h3>
+          <ul class="space-y-4 text-[#4F5665]">
+            <li><a href="#" class="hover:text-[#F53855]">LaslesVPN ?</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">FAQ</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Tutorials</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">About Us</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Privacy Policy</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <!-- Earn Money Column -->
+        <div>
+          <h3 class="font-medium text-lg mb-6">Earn Money</h3>
+          <ul class="space-y-4 text-[#4F5665]">
+            <li><a href="#" class="hover:text-[#F53855]">Affiliate</a></li>
+            <li><a href="#" class="hover:text-[#F53855]">Become Partner</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
