@@ -8,16 +8,19 @@ html {
 .swiper-pagination-bullet {
   width: 15px;
   height: 15px;
-  background: #dde0e4;
-  opacity: 1;
+  background: #f53855;
+  opacity: 0.3;
   margin: 0 5px !important;
+  border-radius: 50%;
+  transition: all 0.3s ease;
 }
 
 .swiper-pagination-bullet-active {
   background: #f53855;
   width: 45px;
   border-radius: 10px;
-  transition: width 0.3s ease;
+  opacity: 1;
+  transition: all 0.3s ease;
 }
 
 @theme {
