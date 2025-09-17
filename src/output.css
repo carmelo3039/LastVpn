@@ -958,20 +958,20 @@ html {
   font-family: 'Rubik', sans-serif;
 }
 .swiper-pagination-bullet {
-  width: 15px;
-  height: 15px;
-  background: #f53855;
-  opacity: 0.3;
+  width: 15px !important;
+  height: 15px !important;
+  background: #f53855 !important;
+  opacity: 0.3 !important;
   margin: 0 5px !important;
-  border-radius: 50%;
-  transition: all 0.3s ease;
+  border-radius: 50% !important;
+  transition: all 0.3s ease !important;
 }
 .swiper-pagination-bullet-active {
-  background: #f53855;
-  width: 45px;
-  border-radius: 10px;
-  opacity: 1;
-  transition: all 0.3s ease;
+  background: #f53855 !important;
+  width: 45px !important;
+  border-radius: 10px !important;
+  opacity: 1 !important;
+  transition: all 0.3s ease !important;
 }
 @property --tw-translate-x {
   syntax: "*";
